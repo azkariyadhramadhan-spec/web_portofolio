@@ -4,7 +4,7 @@ const fs = require("fs");
 const path = require("path");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const ADMIN_PASSWORD = "admin123"; // Ganti password admin sesuai keinginanmu
 const DATA_FILE = path.join(__dirname, "data.json");
 
@@ -158,6 +158,7 @@ app.delete("/api/comments/:id", checkAuth, (req, res) => {
   res.json({ message: "Komentar dihapus" });
 });
 
-app.listen(PORT, () => {
-  console.log(`Server portofolio berjalan di http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server portofolio berjalan di port ${PORT}`);
 });
+
