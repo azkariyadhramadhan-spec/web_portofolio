@@ -1,0 +1,16 @@
+{
+  "profile": {
+    "name": "tes",
+    "bio": "Halo! Saya seorang pelajar dan tertarik dalam pengembangan web yang antusias membangun aplikasi bermanfaat.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Node.js"
+    ],
+    "photo": ""
+  },
+  "projects": [],
+  "certificates": [],
+  "comments": []
+}
